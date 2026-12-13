@@ -6,7 +6,7 @@
 
 body.light-mode {
     --primary-bg: #f6f7f5;
-    --boxes: #e4eee8;
+    --boxes: #cde2d5;
     --primary-text: #17231f;
 }
 
@@ -77,6 +77,21 @@ img {
 #work article img {
     max-width: calc(100% - 3em);
     height: auto;
+}
+
+#work article iframe {
+    margin: 1.5em;
+}
+/*Asked the AI what I should use to call for the embedded youtube video (since I have never worked with iframe stuff. */
+
+#work article {
+    display: flex;
+    flex-direction: column;
+}
+
+#work article img,
+#work article iframe {
+    margin-top: auto;
 }
 
 @media (min-width: 350px) {
